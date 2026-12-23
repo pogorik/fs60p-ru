@@ -1,6 +1,6 @@
 function __vite__mapDeps(indexes) {
   if (!__vite__mapDeps.viteFileDeps) {
-    __vite__mapDeps.viteFileDeps = ["assets/sample-project.COb35JvF.js","assets/hotReplace.BfRBVwiW.js","assets/index-Co5JEu5S.css","assets/the-watch.D6O26wKS.js","assets/index-BDKORhKJ.css","assets/index.BXJSulOs.js","assets/gsapAnimation.pTu-v-2i.js","assets/index-BqUllk65.css","assets/page1.BU5gSym-.js","assets/page2.DTew6172.js"]
+    __vite__mapDeps.viteFileDeps = ["fs60p-ru/assets/sample-project.COb35JvF.js","fs60p-ru/assets/hotReplace.BfRBVwiW.js","fs60p-ru/assets/index-Co5JEu5S.css","fs60p-ru/assets/the-watch.D6O26wKS.js","fs60p-ru/assets/index-BDKORhKJ.css","fs60p-ru/assets/index.BXJSulOs.js","fs60p-ru/assets/gsapAnimation.pTu-v-2i.js","fs60p-ru/assets/index-BqUllk65.css","fs60p-ru/assets/page1.BU5gSym-.js","fs60p-ru/assets/page2.DTew6172.js"]
   }
   return indexes.map((i) => __vite__mapDeps.viteFileDeps[i])
 }
